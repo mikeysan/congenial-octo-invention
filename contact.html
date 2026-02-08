@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch to explore executive coaching and leadership development.">
+    <title>Contact - Leadership Development & Executive Coaching</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="site-header">
+                <a href="index.html" class="logo">Leadership Collective</a>
+                <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Introduction -->
+        <section class="hero">
+            <div class="container-narrow">
+                <h1>Get in touch</h1>
+                <p>If this work resonates with you, I would be glad to hear from you. There is no expectation or obligation — just a conversation to explore whether we might be a good fit.</p>
+            </div>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="section-alt">
+            <div class="container-narrow">
+                <div class="contact-info">
+                    <h2>Email me directly</h2>
+                    <p>The simplest way to start the conversation is to send me an email.</p>
+                    <p><a href="mailto:hello@leadershipcollective.com">hello@leadershipcollective.com</a></p>
+                </div>
+
+                <h2>Or use the form below</h2>
+                <p class="mb-xl">If you prefer, you can use this form to send me a message. I typically respond within 24-48 hours.</p>
+
+                <form id="contact-form" action="https://formspree.io/f/xlgwekda" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="name" required placeholder="Jane Smith">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your email address</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">What would you like to discuss?</label>
+                        <textarea id="message" name="message" required placeholder="Tell me a bit about what brings you here and what you are hoping to explore."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send message</button>
+                </form>
+
+                <div id="form-success" style="display: none; margin-top: var(--space-l); padding: var(--space-l); background-color: var(--green-soft); border-radius: 8px;">
+                    <p style="margin: 0; color: var(--green-primary); font-weight: 500;">Thank you for your message. I will be in touch soon.</p>
+                </div>
+
+                <div id="form-error" style="display: none; margin-top: var(--space-l); padding: var(--space-l); background-color: #f8d7da; border-radius: 8px;">
+                    <p style="margin: 0; color: #721c24; font-weight: 500;">Something went wrong. Please try again or email me directly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- What to Expect -->
+        <section>
+            <div class="container-narrow">
+                <h2>What happens next</h2>
+                <p>Once I receive your message, I will respond within a day or two. If it seems like we might be a good fit, we can arrange a time for an initial conversation — usually a 30-minute call or video meeting.</p>
+                <p>That conversation is an opportunity for us both to explore whether the work feels right. There is no pressure to commit to anything at that stage.</p>
+                <p>If we decide to work together, we will discuss the format, timing, and practicalities. If it is not the right fit, I am happy to point you towards other resources or practitioners who might be more suitable.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Leadership Collective</h4>
+                    <p>Executive coaching and leadership development for senior leaders ready to lead with confidence, credibility, and humanity.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get in touch</h4>
+                    <p><a href="mailto:hello@leadershipcollective.com">hello@leadershipcollective.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Leadership Collective. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
